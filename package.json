@@ -75,7 +75,7 @@
     "@commitlint/cli": "^21.2.2",
     "@commitlint/config-conventional": "^21.2.2",
     "@opencode-ai/plugin": "1.19.6",
-    "@opencode/plugin": "2.4.3",
+    "@opencode/plugin": "2.4.5",
     "@opentui/core": "^0.9.7",
     "@opentui/solid": "^0.9.7",
     "@types/node": "26.6.11",
