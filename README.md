@@ -218,6 +218,7 @@ opencode translation.
 - [sesh](https://github.com/ozandogrultan/opencode-sesh) — search, preview, and resume every session across every project.
 - [ghost](https://github.com/ozandogrultan/opencode-ghost) — suggests your next prompt as ghost text in the empty composer.
 - [quill](https://github.com/ozandogrultan/opencode-quill) — local word completion and next-word prediction as you type.
+- [cue](https://github.com/ozandogrultan/opencode-cue) — argument hints for slash commands, as you type.
 
 ## Contributing
 
